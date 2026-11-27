@@ -2,7 +2,7 @@
 
 A Python-based network packet sniffer project.
 
-## Session Notes
+## Day 1
 
 - Initialized the project repository and main README.
 - Created the `src` package for application modules.
